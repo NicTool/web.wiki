@@ -1,0 +1,1 @@
+Moved [here](https://nictool.github.io/web/Dictionary)
